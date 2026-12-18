@@ -31,7 +31,7 @@ document.querySelector('#shape').onclick=()=>{
   build();draw();
 };
 const palette=Array.from({length:41},(_,i)=>Array.from({length:31},(_,j)=>
-  'rgba('+Math.round(146-45*i/40)+','+Math.round(132+83*i/40)+',255,'+(.38+j*.02)+')'));
+  'rgba('+Math.round(16+36*i/40)+','+Math.round(160+57*i/40)+','+Math.round(129+31*i/40)+','+(.38+j*.02)+')'));
 function draw(){
   const w=canvas.width,h=canvas.height,k=Math.min(w/7.2,h/6.9);
   ctx.clearRect(0,0,w,h);
@@ -61,6 +61,6 @@ const digits=document.querySelector('#digits');
 digits.width=1000;digits.height=520;
 const pen=digits.getContext('2d');
 samples.forEach((sample,i)=>sample.forEach((row,y)=>row.forEach((value,x)=>{
-  pen.fillStyle='rgba(178,177,255,'+(.07+value*.058)+')';
+  pen.fillStyle='rgba(52,211,153,'+(.07+value*.058)+')';
   pen.fillRect(72+i*300+x*33,130+y*33,29,29);
 })));
