@@ -23,3 +23,12 @@ details[open] summary:after{content:'−'}
 dl{display:grid;grid-template-columns:98px 1fr;gap:12px;margin:28px 0 0;border-top:1px solid var(--line);padding-top:24px}dd{margin:0}
 @media(max-width:800px){.job,#research{grid-template-columns:1fr;gap:14px}.job{padding:24px 0}#research h2{max-width:none;margin-bottom:18px}dl{grid-template-columns:1fr;gap:5px}dd{margin-bottom:10px}}
 .grid .case{width:100%}.grid .case p{margin:14px 0 4px}.grid article:has(.case) .links{margin-top:0}
+.featured{display:grid;grid-template-columns:1.16fr 1fr;gap:5%;align-items:center;background:#ebebfa;border-radius:20px;padding:clamp(22px,3.6vw,56px);margin-top:40px}
+.featured .preview{display:block;border-radius:12px;overflow:hidden;box-shadow:0 16px 38px #1a25651c;transition:transform .25s ease}
+.featured .preview:hover{transform:translateY(-4px)}
+.featured img{display:block;width:100%;height:auto}
+.featured h3{font-size:clamp(36px,4vw,56px);letter-spacing:-.06em;margin:10px 0 16px}
+.featured p{font-size:17px;margin:10px 0}
+.featured .links{margin-top:20px}
+.featured .links a{border-bottom:1px solid #9798ad}
+@media(max-width:900px){.featured{grid-template-columns:1fr;gap:24px}.featured p{font-size:16px}.featured .links{gap:20px}.featured small{font-size:10px}}
