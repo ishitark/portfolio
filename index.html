@@ -3,29 +3,43 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rajkumar Mall — AI/ML Engineer</title>
 <meta name="description" content="Rajkumar Mall builds AI agents and machine learning systems. Try TripPilot and Signal Lab, and explore reproducible experiments in forecasting and classification.">
-<link rel="stylesheet" href="portfolio.css">
-</head><body>
-<nav><a class="brand" href="#top" aria-label="Rajkumar Mall home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#304ffe"/><path d="M7 25V9h7q8 0 4 8l-5 1 6 7m1-11 4-5 3 16" stroke="white" fill="none" stroke-width="2.8"/></svg>Rajkumar Mall</a><div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact ↗</a></div></nav>
+<link rel="stylesheet" href="portfolio.css?v=2">
+<link rel="stylesheet" href="experience.css"></head><body>
+<nav><a class="brand" href="#top" aria-label="Rajkumar Mall home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#304ffe"/><path d="M7 25V9h7q8 0 4 8l-5 1 6 7m1-11 4-5 3 16" stroke="white" fill="none" stroke-width="2.8"/></svg>Rajkumar Mall</a><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact ↗</a></div></nav>
 <main id="top">
 <header><div class="intro"><small>AI / ML ENGINEER</small><h1>Rajkumar<br>Mall<span>.</span></h1>
-<p>I build AI agents and train models, then test where they fail. My work spans LLM fine-tuning, forecasting and explainable NLP.</p>
+<p>I build multi-agent systems as an AI/ML Engineering Intern at DNIF Hypercloud. I work on LLM fine-tuning, tool use and model evaluation.</p>
 <div class="links"><a class="primary" href="#work">Explore my work ↓</a><a href="https://github.com/ishitark">GitHub ↗</a></div></div>
-<figure><canvas id="cloud" aria-label="Rotating blue point cloud in the shape of a trefoil knot"></canvas><figcaption>01 / PARAMETRIC POINT CLOUD <button id="pause" aria-label="Pause rotation">Ⅱ</button></figcaption></figure>
+<figure><canvas id="cloud" aria-label="Rotating blue point cloud in the shape of a trefoil knot"></canvas><figcaption><span id="shapeName">01 / TREFOIL</span><button id="shape" type="button">Change shape ↗</button> <button id="pause" aria-label="Pause rotation">Ⅱ</button></figcaption></figure>
 </header>
 <section id="work"><div class="heading"><h2>Selected work</h2><small>01 — 04</small></div>
 <div class="grid">
 <article><div class="visual travel" aria-hidden="true"><svg viewBox="0 0 500 260"><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#b8c4ed"/></pattern></defs><rect width="500" height="260" fill="url(#dots)"/><path d="M-20 130Q90 260 170 160T330 90T520 0" stroke="white" stroke-width="35" fill="none" opacity=".7"/><path d="M68 188C80 62 140 54 196 97S277 230 332 165S365 48 438 58" fill="none" stroke="#304ffe" stroke-width="5" stroke-dasharray="9 6"/><g fill="white" stroke="#304ffe" stroke-width="6"><circle cx="68" cy="188" r="9"/><circle cx="196" cy="97" r="9"/><circle cx="332" cy="165" r="9"/></g><path fill="#304ffe" d="M438 60q-42-50 0-52 42 2 0 52"/><circle cx="438" cy="27" r="7" fill="white"/><g fill="#182958" font-family="monospace" font-size="14"><text x="48" y="222">START</text><text x="172" y="70">DAY 01</text><text x="310" y="201">DAY 02</text><text x="414" y="88">DAY 03</text></g></svg></div>
-<small>01 / AI AGENTS · PYTHON · LANGFUSE</small><h3>TripPilot</h3><p>A travel agent that checks weather, cites places and plans each day against a budget. It asks for approval before external actions. Bookings are simulated.</p>
-<div class="links"><a href="https://tripilot-demo.vercel.app/">Live demo ↗</a><a href="https://github.com/ishitark/tripilot">Source ↗</a></div></article>
+<small>01 / AI AGENTS · PYTHON · LANGFUSE</small><h3>TripPilot</h3><p>A LangGraph travel planner that delegates research, logistics and booking to specialist agents. It asks before taking external actions and simulates bookings.</p>
+<div class="links"><a href="https://tripilot-demo.vercel.app/">Live demo ↗</a><a href="https://github.com/ishitark/tripilot">Source ↗</a></div><details class="case"><summary>Inside TripPilot</summary><p>One agent coordinates 24 tools. The web app and command line share conversation memory, and the system can switch among seven LLM providers.</p><p>In my tests, caching DNS lookups and checking Wikivoyage first cut planning time from about 55 seconds to 6 seconds. I use Langfuse traces and more than 270 backend tests to catch regressions.</p></details></article>
 <article><div class="visual signal"><div><small>SMS CLASSIFIER / TEST SET</small><b>97.8% <em>precision</em></b><div class="track"><i></i></div><div class="row">136 spam detected · 3 false alarms</div></div></div>
 <small>02 / NLP · SCIKIT-LEARN · JAVASCRIPT</small><h3>Signal Lab</h3><p>Test a spam classifier in your browser. Remove a word to see its effect, then change the cutoff to explore the tradeoff between false alarms and missed spam.</p>
-<div class="links"><a href="https://ishitark.github.io/signal-lab/">Live demo ↗</a><a href="https://github.com/ishitark/signal-lab">Source ↗</a></div></article>
+<div class="links"><a href="https://ishitark.github.io/signal-lab/">Live demo ↗</a><a href="https://github.com/ishitark/signal-lab">Source ↗</a></div><details class="case"><summary>Inside Signal Lab</summary><p>I removed duplicates before splitting the dataset, then trained logistic regression on 3,821 messages. The browser uses the learned word weights to score new examples locally.</p><p>At the default cutoff, the classifier caught 136 of 149 spam messages and flagged 3 legitimate messages. Moving the slider shows how those counts change.</p></details></article>
 <article><div class="visual chart"><svg viewBox="0 0 500 260" role="img" aria-label="Forecast errors for six consecutive windows. Boosting beats the weekly baseline in five."><g stroke="#d6cec2"><path d="M40 55H460M40 105H460M40 155H460M40 205H460"/></g><g fill="none" stroke-width="4" stroke-linejoin="round"><path stroke="#a59a89" stroke-dasharray="6 5" d="M40 111L124 152L208 103L292 68L376 43L460 70"/><path stroke="#db5125" d="M40 135L124 149L208 104L292 94L376 130L460 112"/></g><g font-size="13" font-family="monospace"><text x="40" y="235" fill="#ad3815">━ BOOSTING</text><text x="260" y="235" fill="#665a4a">┄ WEEKLY BASELINE</text></g></svg></div>
 <small>03 / TIME SERIES · GRADIENT BOOSTING</small><h3>Bike Demand</h3><p>Forecasting tomorrow’s rental demand from past counts and calendar data reduced mean absolute error by 26.1% against a weekly baseline over 180 days.</p>
 <div class="links"><a href="https://github.com/ishitark/bike-demand">Read the backtest ↗</a></div></article>
 <article><div class="visual digits"><canvas id="digits" aria-label="Three pixelated handwritten digits from the scikit-learn dataset"></canvas></div>
 <small>04 / COMPUTER VISION · CALIBRATION</small><h3>Digit Confidence</h3><p>When should a model ask for help? A calibrated SVM accepted 96% of clean test images with 99.31% accuracy. Adding noise exposed the limits of that cutoff.</p>
 <div class="links"><a href="https://github.com/ishitark/digit-confidence">Read the experiment ↗</a></div></article></div></section>
-<section id="about"><h2>About me</h2><div><p>I’m Rajkumar, an AI/ML engineer interested in how models behave once people start using them. I work on LLM fine-tuning, tool use and evaluation, alongside classical machine learning.</p><p>In TripPilot, I check whether the agent used the right tools. In Signal Lab, I make the classifier’s mistakes visible so anyone can explore the cost of changing a decision.</p><small>PYTHON / TYPESCRIPT / SCIKIT-LEARN / LANGFUSE</small></div></section>
+
+<section id="experience">
+<div class="heading"><h2>Experience</h2><small>2023 — PRESENT</small></div>
+<div class="job"><time>Sep 2026 — Present</time><div><h3>DNIF Hypercloud</h3><b>AI/ML Engineering Intern</b></div><p>I build workflows with LangGraph and Deep Agents, integrate multimodal models and evaluate how agents handle multi-step tasks.</p></div>
+<div class="job"><time>May — Oct 2024</time><div><h3>Wipro</h3><b>Data Analyst</b></div><p>I cleaned and validated claims data with Python and SQL, then automated repetitive checks to reduce manual review.</p></div>
+<div class="job"><time>2023 — 2024</time><div><h3>RKALTech</h3><b>Founder &amp; AI Developer</b></div><p>I prototyped AI models and the APIs behind them, from designing the data flow to deploying the application.</p></div>
+</section>
+<section id="research"><h2>Beyond the demos</h2>
+<div class="notes">
+<details open><summary>Krishi Balancer</summary><small>ROBOTICS / IIT BOMBAY E-YANTRA</small><p>I built the feedback loop that read and validated sensor data in real time. The project reached the national finals of IIT Bombay’s e-Yantra competition.</p></details>
+<details><summary>MORA / Rukmani</summary><small>LOCAL INFERENCE / PYTORCH</small><p>I built an offline assistant for questions and document processing with PyTorch, Hugging Face and Ollama. I experimented with quantized models to reduce inference time and hardware requirements.</p></details>
+<details><summary>Dr. Tejal</summary><small>DOCUMENT PROCESSING / NLP</small><p>I built a pipeline that classifies documents and extracts named entities from unstructured text. REST APIs handle parsing, streaming and validation of the structured output.</p></details>
+</div></section>
+<section id="about"><h2>About me</h2><div><p>I’m pursuing an M.Sc. in Artificial Intelligence and Machine Learning at B.K. Birla College, Kalyan, with graduation expected in 2027.</p><p>I earned my B.Sc. in Information Technology from NKTT Degree College in 2025 with a CGPI of 9.2/10. I also won a campus blind coding competition and served as technical lead for AI workshops and coding events.</p>
+<dl><dt>AI &amp; ML</dt><dd>LangGraph, Deep Agents, PyTorch, Hugging Face, scikit-learn</dd><dt>Backend</dt><dd>Python, FastAPI, SQL, TypeScript, PostgreSQL</dd><dt>Evaluation</dt><dd>Langfuse, pytest, Vitest, GitHub Actions</dd></dl></div></section>
 <footer id="contact"><small>CONTACT</small><h2>Let’s talk<span>.</span></h2><a class="email" href="mailto:rajkumarmall043@gmail.com">rajkumarmall043@gmail.com ↗</a><div class="links"><a href="https://github.com/ishitark">GitHub ↗</a><a href="https://www.linkedin.com/in/rajkumar-mall-12b35b254/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div></footer>
-</main><script src="visuals.js"></script></body></html>
+</main><script src="visuals.js?v=2"></script></body></html>

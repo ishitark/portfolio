@@ -1,0 +1,25 @@
+#shapeName{color:inherit}figcaption #shape{width:auto;height:auto;border:0;border-radius:4px;background:none;color:#cacaff;font:inherit;cursor:pointer;padding:8px;box-shadow:none}
+#shape:hover{color:white;text-decoration:underline}
+.job{display:grid;grid-template-columns:22% 33% 1fr;align-items:start;gap:12px;padding:32px 0;border-top:1px solid var(--line)}
+.job:last-child{padding-bottom:0}
+.job h3{font-size:clamp(24px,2.2vw,33px);letter-spacing:-.045em;line-height:1.2;margin:0 0 8px}
+.job b,dt{font-size:15px;color:var(--accent)}
+.job time{font:500 14px/1.6 monospace;color:var(--muted)}
+.job p,.notes p,.case p,dd{font-size:16px;line-height:1.6;color:var(--muted)}
+#experience .heading{margin-bottom:38px}
+#research{display:grid;grid-template-columns:40% 1fr;gap:7%}
+#research h2{max-width:9em}
+.notes details{border-bottom:1px solid var(--line);padding:18px 0}
+.notes details:first-child{padding-top:0}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font:400 24px monospace;color:var(--accent)}
+details[open] summary:after{content:'−'}
+.notes summary{font-weight:600;letter-spacing:-.04em;font-size:clamp(23px,2.2vw,30px)}
+.notes small{display:block;margin:18px 0 8px}
+.case{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.case summary{font-weight:600;font-size:15px}
+.case p{margin:12px 0 0}
+dl{display:grid;grid-template-columns:98px 1fr;gap:12px;margin:28px 0 0;border-top:1px solid var(--line);padding-top:24px}dd{margin:0}
+@media(max-width:800px){.job,#research{grid-template-columns:1fr;gap:14px}.job{padding:24px 0}#research h2{max-width:none;margin-bottom:18px}dl{grid-template-columns:1fr;gap:5px}dd{margin-bottom:10px}}
+.grid .case{width:100%}.grid .case p{margin:14px 0 4px}.grid article:has(.case) .links{margin-top:0}
