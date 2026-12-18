@@ -1,0 +1,500 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Rajkumar Mall \174 AI\057ML Engineer)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 6 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 7 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 10 0 R ]
+>>
+endobj
+6 0 obj
+<<
+/Length 10464
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48.51969 785.7087 cm
+q
+.078431 .188235 .290196 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 178.9101 0 Td (RAJKUMAR MALL) Tj T* -178.9101 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 774.7087 cm
+q
+BT 1 0 0 1 0 2 Tm 110.91409999999999 0 Td /F1 9 Tf .2 .3 .4 rg (Thane, India   |   rajkumarmall043@gmail.com   |   github.com/ishitark) Tj ET
+Q
+Q
+q
+1 0 0 1 48.51969 757.7087 cm
+q
+.086275 .486275 .501961 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 756.1087 cm
+q
+.6 w
+1 J
+.772549 .827451 .862745 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 710.9087 cm
+q
+BT 1 0 0 1 0 34.3 Tm 10.8 TL /F1 8.9 Tf 0 0 0 rg (AI/ML Engineer and M.Sc. Artificial Intelligence & Machine Learning candidate building agentic AI systems with LangGraph) Tj T* (and Deep Agents. Hands-on with LLM applications, multi-agent orchestration, tool calling, human-in-the-loop approvals,) Tj T* -0.086442 Tw (evaluation and tracing, and API-based Python services. Experience at DNIF Hypercloud \(AI/ML Engineering Intern\) and in data) Tj T* 0 Tw (processing at Wipro, plus a robotics and real-time sensor background from IIT Bombay e-Yantra.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 693.9087 cm
+q
+.086275 .486275 .501961 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 692.3087 cm
+q
+.6 w
+1 J
+.772549 .827451 .862745 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 679.5087 cm
+q
+BT 1 0 0 1 0 1.9 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (Programming:) Tj /F1 8.9 Tf ( Python, SQL, Java, JavaScript, TypeScript) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 657.9087 cm
+q
+BT 1 0 0 1 0 12.7 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (Agentic AI:) Tj /F1 8.9 Tf ( LangGraph, Deep Agents, Multi-Agent Orchestration, Tool Calling, Human-in-the-Loop, MCP, Agent Memory,) Tj T* (Guardrails) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 636.3087 cm
+q
+BT 1 0 0 1 0 12.7 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (AI/ML:) Tj /F1 8.9 Tf ( PyTorch, Hugging Face, LLMs, NLP, Multimodal AI, Neural Networks, Model Quantization, Ollama, GPU Acceleration,) Tj T* (Low-Latency Inference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 625.5087 cm
+q
+BT 1 0 0 1 0 1.9 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (LLM Evaluation & Observability:) Tj /F1 8.9 Tf ( Langfuse, Offline Eval Gates, Regression Testing, pytest, vitest) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 603.9087 cm
+q
+BT 1 0 0 1 0 12.7 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (Backend & Data:) Tj /F1 8.9 Tf ( FastAPI, REST APIs, Server-Sent Events \(SSE\), SQLite, MySQL, PostgreSQL, NumPy, Pandas, Data) Tj T* (Pipelines, Data Validation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 593.1087 cm
+q
+BT 1 0 0 1 0 1.9 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (Engineering:) Tj /F1 8.9 Tf ( Docker, Linux, Git, GitHub Actions \(CI\), Next.js, React) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 576.1087 cm
+q
+.086275 .486275 .501961 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 574.5087 cm
+q
+.6 w
+1 J
+.772549 .827451 .862745 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 561.0087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.2 Tf 11 TL (AI/ML Engineering Intern | DNIF Hypercloud, Kanjurmarg, Mumbai | 09 Sep 2026 - Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 550.2087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 550.2087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Develop agentic AI workflows and orchestration patterns using LangGraph and Deep Agents.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 539.4087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 539.4087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Work with multimodal AI models and apply them within intelligent application workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 528.6087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 528.6087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Evaluate agent-based approaches for complex, multi-step task handling in an AI engineering environment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 515.1087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.2 Tf 11 TL (Data Analyst | Wipro | May 2024 - Oct 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 504.3087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 504.3087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Processed, cleansed, and validated claims-related datasets using Python and SQL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 493.5087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 493.5087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Built automation scripts for data wrangling that reduced repetitive manual validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 480.0087 cm
+q
+BT 1 0 0 1 0 1.8 Tm 11 TL /F2 9.2 Tf 0 0 0 rg (Founder & AI Developer | RKALTech | 2023 - 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 458.4087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 13.1 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 458.4087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12.7 Tm /F1 8.9 Tf 10.8 TL (Developed AI model and API-backend prototypes across data architecture, application development, and deployment) Tj T* (workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 441.4087 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf .086275 .486275 .501961 rg (SELECTED AI & ENGINEERING PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 439.8087 cm
+q
+.6 w
+1 J
+.772549 .827451 .862745 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 426.3087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.2 Tf 11 TL (TripPilot: Agentic AI Travel Planner | Python, FastAPI, LangGraph, Deep Agents, Next.js, Langfuse | Oct 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 393.9087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 23.9 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 393.9087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 23.5 Tm /F1 8.9 Tf 10.8 TL (Built a multi-agent travel planner on Deep Agents and LangGraph. A primary agent delegates to specialist sub-agents) Tj T* (\(destination research, logistics, booking\) and 24 tools across risk tiers, and returns day-by-day itineraries with real weather,) Tj T* (routes, budgets, and cited sources.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 372.3087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 13.1 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 372.3087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12.7 Tm /F1 8.9 Tf 10.8 TL (Added human-in-the-loop approvals \(approve, edit, reject\) for emails, reminders, and bookings, plus a travel-only scope) Tj T* (gate, token auth, SSRF-safe HTTP, and PII masking. Bookings run in a sandbox; no real payments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 339.9087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 23.9 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 339.9087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 23.5 Tm /F1 8.9 Tf 10.8 TL -0.101014 Tw (Streamed responses over SSE to a Next.js web chat and a CLI that share one agent. Added SQLite checkpointing for thread) Tj T* 0 Tw (memory, long-term memory, per-run token, cost, and time budgets, and retry and fallback across 7 LLM providers \(Gemini,) Tj T* (Groq, Mistral, Cerebras, OpenAI, Anthropic, OpenRouter\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 307.5087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 23.9 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 307.5087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 23.5 Tm /F1 8.9 Tf 10.8 TL (Traced runs with Langfuse and added a GitHub Actions eval gate \(offline mock-LLM tests, scope rules, tsc, vitest, Next) Tj T* (build\) backed by 270+ backend tests to block regressions in prompts, tools, and models. Cut trip-plan latency from about 55) Tj T* (s to about 6 s with DNS caching and a Wikivoyage-first retrieval order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 294.0087 cm
+q
+BT 1 0 0 1 0 1.8 Tm 11 TL /F2 9.2 Tf 0 0 0 rg (Dr. Tejal AI Health Intelligence Engine: NLP & Streaming Pipeline) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 283.2087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 283.2087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Built multi-stage NLP classification and named-entity extraction pipelines for unstructured document inputs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 272.4087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 272.4087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Implemented REST API-based structured parsing, streaming, and validation workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 258.9087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.8 Tm /F2 9.2 Tf 11 TL (MORA / Rukmani: Offline Edge LLM Assistant | PyTorch, Ollama, Hugging Face) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 248.1087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 248.1087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Built an offline local AI assistant for query and document processing using PyTorch, Ollama, and Hugging Face.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 237.3087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 237.3087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Explored quantized LLM inference to reduce latency and hardware execution overhead.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 223.8087 cm
+q
+BT 1 0 0 1 0 1.8 Tm 11 TL /F2 9.2 Tf 0 0 0 rg (IIT Bombay e-Yantra Krishi Balancer: Robotics & Real-Time Control) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 213.0087 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 58.51969 213.0087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F1 8.9 Tf 10.8 TL (Implemented real-time sensor data capture, validation, and feedback-control logic; reached the national finalist stage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 196.0087 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf .086275 .486275 .501961 rg (EDUCATION & ACHIEVEMENTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 194.4087 cm
+q
+.6 w
+1 J
+.772549 .827451 .862745 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 181.6087 cm
+q
+BT 1 0 0 1 0 1.9 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (M.Sc. Artificial Intelligence & Machine Learning) Tj /F1 8.9 Tf (, B.K. Birla College, Kalyan | Expected 2027) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 170.8087 cm
+q
+BT 1 0 0 1 0 1.9 Tm 10.8 TL /F2 8.9 Tf 0 0 0 rg (B.Sc. Information Technology) Tj /F1 8.9 Tf ( \(CGPI 9.2/10\), NKTT Degree College, Thane | 2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 149.2087 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12.7 Tm /F1 8.9 Tf 10.8 TL (IIT Bombay e-Yantra competition finalist | Campus-wide Blind Coding Competition winner | Technical Lead for AI workshops) Tj T* (and coding events) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+7 0 obj
+<<
+/F1 8 0 R
+/F2 9 0 R
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 360.2981 774 436.0859 786 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057ishitark)
+>>
+/P 4 0 R
+>>
+endobj
+xref
+0 11
+0000000005 65535 f 
+0000000015 00000 n 
+0000000100 00000 n 
+0000000159 00000 n 
+0000000208 00000 n 
+0000000000 00001 f 
+0000000426 00000 n 
+0000010943 00000 n 
+0000010984 00000 n 
+0000011091 00000 n 
+0000011203 00000 n 
+trailer
+<<
+/Size 11
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+11397
+%%EOF
